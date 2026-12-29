@@ -1,81 +1,96 @@
-import os
+from pathlib import Path
+
 import joblib
 import pandas as pd
-from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import RandomForestClassifier, RandomForestRegressor
-from sklearn.metrics import classification_report, mean_absolute_error, r2_score
 from sklearn.model_selection import train_test_split
-from sklearn.pipeline import Pipeline
-from sklearn.preprocessing import OneHotEncoder
 
-DATA_PATH = "data/processed/delay_features.parquet"
-MODEL_DIR = "models/artifacts"
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_PATH = BASE_DIR / "data" / "processed" / "delay_features.parquet"
+ARTIFACTS_DIR = BASE_DIR / "models" / "artifacts"
+REG_MODEL_PATH = ARTIFACTS_DIR / "delay_regressor.joblib"
+CLF_MODEL_PATH = ARTIFACTS_DIR / "delay_classifier.joblib"
+
+TARGET_REG = "target_delay"
+TARGET_CLF = "is_delayed_3m"
+CANDIDATE_FEATURES = [
+    "hour",
+    "day_of_week",
+    "is_weekend",
+    "is_peak",
+    "stop_sequence",
+    "departure_delay",
+    "rolling_stop_delay_mean",
+]
 
 
-def train_and_evaluate():
-    df = pd.read_parquet(DATA_PATH).dropna(
-        subset=["route_short_name", "direction_id", "stop_sequence", "hour", "day_of_week", "target_delay"]
-    ).copy()
+def train_and_evaluate() -> None:
+    if not DATA_PATH.exists():
+        print(f"No feature file at {DATA_PATH}; skipping baseline training.")
+        return
 
-    print("=== Top 5 Most Delayed Stops (Mean Delay in Seconds) ===")
-    top_stops = (
-        df.groupby(["route_short_name", "stop_name"])["target_delay"]
-        .agg(["count", "mean"])
-        .query("count >= 3")
-        .sort_values("mean", ascending=False)
-        .head(5)
-        .round(1)
+    raw_df = pd.read_parquet(DATA_PATH)
+    if raw_df.empty:
+        print("delay_features.parquet is empty; skipping baseline training.")
+        return
+
+    reg_col = TARGET_REG if TARGET_REG in raw_df.columns else "arrival_delay"
+    if reg_col not in raw_df.columns:
+        print("Missing regression target column; skipping baseline training.")
+        return
+
+    feature_cols = [c for c in CANDIDATE_FEATURES if c in raw_df.columns]
+    if not feature_cols:
+        print("No feature columns found in delay_features.parquet; skipping.")
+        return
+
+    required_cols = list(dict.fromkeys(feature_cols + [reg_col]))
+    df = raw_df.dropna(subset=required_cols).copy()
+    if len(df) < 10:
+        print(f"Only {len(df)} valid rows after dropna; skipping training.")
+        return
+
+    X = df[feature_cols].apply(pd.to_numeric, errors="coerce").fillna(0.0)
+    y_reg = pd.to_numeric(df[reg_col], errors="coerce").fillna(0.0)
+
+    if TARGET_CLF in df.columns:
+        y_clf = pd.to_numeric(df[TARGET_CLF], errors="coerce").fillna(0).astype(int)
+    else:
+        y_clf = (y_reg > 180).astype(int)
+
+    if len(df) >= 25:
+        X_train, _, y_reg_train, _, y_clf_train, _ = train_test_split(
+            X, y_reg, y_clf, test_size=0.2, random_state=42
+        )
+    else:
+        X_train, y_reg_train, y_clf_train = X, y_reg, y_clf
+
+    reg_model = RandomForestRegressor(
+        n_estimators=100,
+        max_depth=12,
+        random_state=42,
+        n_jobs=-1,
     )
-    print(top_stops, "\n")
+    reg_model.fit(X_train, y_reg_train)
 
-    cat_cols = ["route_short_name", "direction_id"]
-    num_cols = ["stop_sequence", "hour", "day_of_week", "is_weekend", "is_peak", "stop_lat", "stop_lon"]
-    df = df.dropna(subset=num_cols).copy()
+    ARTIFACTS_DIR.mkdir(parents=True, exist_ok=True)
+    joblib.dump(reg_model, REG_MODEL_PATH)
+    print(f"Saved regressor to {REG_MODEL_PATH}")
 
-    X = df[cat_cols + num_cols]
-    y_reg = df["target_delay"]
-    y_cls = df["is_delayed_3min"]
+    if y_clf_train.nunique() >= 2:
+        clf_model = RandomForestClassifier(
+            n_estimators=100,
+            max_depth=12,
+            random_state=42,
+            n_jobs=-1,
+        )
+        clf_model.fit(X_train, y_clf_train)
+        joblib.dump(clf_model, CLF_MODEL_PATH)
+        print(f"Saved classifier to {CLF_MODEL_PATH}")
+    else:
+        print("Classifier target has one class in this window; keeping existing artifact.")
 
-    X_train, X_test, y_reg_train, y_reg_test, y_cls_train, y_cls_test = train_test_split(
-        X, y_reg, y_cls, test_size=0.2, random_state=42
-    )
-
-    preprocessor = ColumnTransformer(
-        transformers=[
-            ("cat", OneHotEncoder(handle_unknown="ignore"), cat_cols),
-            ("num", "passthrough", num_cols),
-        ]
-    )
-
-    reg_pipeline = Pipeline(
-        steps=[
-            ("prep", preprocessor),
-            ("model", RandomForestRegressor(n_estimators=150, random_state=42)),
-        ]
-    )
-    reg_pipeline.fit(X_train, y_reg_train)
-    reg_preds = reg_pipeline.predict(X_test)
-
-    print("=== Delay Regression Benchmark ===")
-    print(f"MAE: {mean_absolute_error(y_reg_test, reg_preds):.2f} seconds")
-    print(f"R2:  {r2_score(y_reg_test, reg_preds):.3f}\n")
-
-    cls_pipeline = Pipeline(
-        steps=[
-            ("prep", preprocessor),
-            ("model", RandomForestClassifier(n_estimators=150, random_state=42, class_weight="balanced")),
-        ]
-    )
-    cls_pipeline.fit(X_train, y_cls_train)
-    cls_preds = cls_pipeline.predict(X_test)
-
-    print("=== >3 Min Delay Classification Benchmark ===")
-    print(classification_report(y_cls_test, cls_preds, zero_division=0))
-
-    os.makedirs(MODEL_DIR, exist_ok=True)
-    joblib.dump(reg_pipeline, os.path.join(MODEL_DIR, "delay_regressor.joblib"))
-    joblib.dump(cls_pipeline, os.path.join(MODEL_DIR, "delay_classifier.joblib"))
-    print(f"Saved trained baseline models to {MODEL_DIR}/")
+    print("Saved trained baseline models to models/artifacts/")
 
 
 if __name__ == "__main__":

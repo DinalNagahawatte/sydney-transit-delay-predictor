@@ -59,6 +59,17 @@ def build_features() -> None:
     df["stop_id"] = df["stop_id"].astype(str).str.strip()
     df = df.drop_duplicates(subset=["trip_id", "stop_id"], keep="last").copy()
 
+    if "stop_sequence" not in df.columns:
+        df["stop_sequence"] = (
+            df.groupby("trip_id").cumcount().add(1).astype("int64")
+        )
+    else:
+        df["stop_sequence"] = (
+            pd.to_numeric(df["stop_sequence"], errors="coerce")
+            .fillna(df.groupby("trip_id").cumcount().add(1))
+            .astype("int64")
+        )
+
     if TRIPS_PATH.exists():
         trips = pd.read_csv(TRIPS_PATH, dtype=str)
         trip_cols = [
@@ -99,8 +110,10 @@ def build_features() -> None:
     else:
         df["stop_name"] = df["stop_name"].fillna(df["stop_id"])
 
-    df["hour"] = df["collected_dt"].dt.hour.astype("int64")
-    df["day_of_week"] = df["collected_dt"].dt.dayofweek.astype("int64")
+    dt_acc = df["collected_dt"].dt
+    dow = getattr(dt_acc, "day_of_week", dt_acc.dayofweek)
+    df["hour"] = dt_acc.hour.astype("int64")
+    df["day_of_week"] = dow.astype("int64")
     df["is_weekend"] = df["day_of_week"].isin([5, 6]).astype("int64")
     df["is_peak"] = df["hour"].isin([7, 8, 9, 16, 17, 18]).astype("int64")
     df["is_delayed_3m"] = (df["target_delay"] > 180).astype("int64")
