@@ -27,20 +27,27 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run ETL (collect once, build features, retrain)
+        id: etl
         env:
           TFNSW_API_KEY: ${{ secrets.TFNSW_API_KEY }}
         run: |
-          python etl/collect_delays.py --once
-          python etl/build_features.py
-          python models/train_baseline.py
+          set -o pipefail
+          python etl/collect_delays.py --once | tee collect.log
+          INSERTED=$(awk -F'inserted ' '/inserted [0-9]+ stop-time rows/{print $2}' collect.log | awk '{print $1}' | tail -n1)
+          INSERTED=${INSERTED:-0}
+          echo "inserted=$INSERTED" >> "$GITHUB_OUTPUT"
+          if [ "$INSERTED" -gt 0 ]; then
+            python etl/build_features.py
+            python models/train_baseline.py
+          else
+            echo "0 new rows; skipping feature rebuild and model retrain."
+          fi
 
       - name: Commit and push updated data
+        if: steps.etl.outputs.inserted != '0'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-
-          echo "Working tree before staging:"
-          git status --porcelain
 
           git add -A -- data/processed/delay_features.parquet models/artifacts/ || true
           if ! git diff --staged --quiet; then
