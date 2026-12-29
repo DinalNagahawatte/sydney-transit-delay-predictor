@@ -1,0 +1,517 @@
+stop_id,stop_name,stop_lat,stop_lon
+211311,Balaclava Rd opp Shalom Centre,-33.77673,151.110177
+211316,"Macquarie University Campus, University Ave, Stand D",-33.777129,151.11174
+211317,"Shalom Centre, Balaclava Rd",-33.77693,151.110048
+211338,Jarvis Cct,-33.793159,151.135001
+211339,Halifax St before Wicks Rd,-33.789691,151.133777
+211344,"Macquarie Centre, Stand B",-33.776556,151.119341
+211599,Stewart St after Marsden Rd,-33.797149,151.062888
+211621,Kissing Point Rd opp New Settlers Park,-33.804466,151.027801
+211711,"Telopea Light Rail, Sturt St",-33.794574,151.041344
+211712,Sturt St opp Telopea Light Rail,-33.794361,151.041703
+211713,"Dundas Park, Yates Ave",-33.794488,151.056543
+211714,Alexander St opp Perry St,-33.792413,151.056275
+211715,"Sir Thomas Mitchell Reserve, Alexander St",-33.790695,151.055303
+211716,Alexander St at Hart St,-33.787376,151.054007
+211717,"Faith Baptist Church, Evans Rd",-33.787263,151.052538
+211718,Evans Rd after Seymour St,-33.788902,151.051739
+211719,Evans Rd opp St Bernadette's Primary School,-33.790705,151.051283
+211721,Kissing Point Rd before Rippon Ave,-33.80345,151.032542
+211722,"Fred Robertson Park, Kissing Point Rd",-33.80304,151.03276
+211723,"Church Of Christ, Shortland St",-33.794353,151.043438
+211729,Shortland St opp Church Of Christ,-33.794294,151.043652
+211730,Shortland St opp Telopea Shops,-33.795099,151.045642
+211731,Evans Rd opp Acacia Park,-33.793114,151.048844
+211733,Evans Rd opp Seymour St,-33.788754,151.051637
+211734,Evans Rd opp Faith Baptist Church,-33.78722,151.052374
+211735,Alexander St at Friendship St,-33.787653,151.054308
+211736,Alexander St opp Sir Thomas Mitchell Reserve,-33.79068,151.05548
+211737,Alexander St before Perry St,-33.792246,151.056365
+211738,Yates Ave opp Dundas Park,-33.794612,151.057046
+211739,"Yates Avenue Public School, Yates Ave",-33.795467,151.057554
+211740,Yates Ave at King St,-33.79652,151.059781
+211741,"St Bernadette's Primary School, Evans Rd",-33.79115,151.050961
+211760,Kissing Point Rd opp Burke St,-33.800478,151.041652
+211761,Kissing Point Rd at Burke St,-33.800123,151.041718
+211762,Kissing Point Rd opp Kirby St,-33.799202,151.044586
+211763,Kissing Point Rd at Park Rd,-33.801868,151.04007
+211764,Kissing Point Rd opp Park Rd,-33.801733,151.039803
+211765,Kissing Point Rd at Elder Rd,-33.802966,151.03889
+211766,Kissing Point Rd before Leamington Rd,-33.80311,151.037508
+211770,"Acacia Park, Evans Rd",-33.793325,151.048741
+211771,"Telopea Shops, Shortland St",-33.795058,151.045297
+211772,"New Settlers Park, Kissing Point Rd",-33.804167,151.02738
+211776,Alexander St opp Neptune St,-33.78928,151.0546
+211777,Marsden Rd opp Brush Park Bowling Club,-33.795332,151.06496
+211779,Alexander St at Neptune St,-33.789077,151.054304
+211781,Marsden Rd opp Lawson St,-33.793335,151.066206
+212211,"Eastwood Station, Railway Pde, Stand C",-33.790424,151.082693
+212212,"Eastwood Station, Railway Pde, Stand D",-33.790586,151.082854
+212214,"Eastwood Station, West Pde, Stand A",-33.790525,151.081817
+212258,"Brush Park Bowling Club, Marsden Rd",-33.79626,151.065335
+212259,Marsden Rd before Lawson St,-33.793341,151.06638
+212278,"Moore Park, Balaclava Rd",-33.786367,151.08599
+212279,Balaclava Rd opp Moore Park,-33.786486,151.086165
+212280,Balaclava Rd opp Gordon St,-33.785943,151.088282
+212281,Balaclava Rd after Gordon St,-33.786089,151.088236
+212282,Balaclava Rd at Gwendale Cres,-33.785527,151.090495
+212283,Balaclava Rd at Alexandria Ave,-33.785663,151.090488
+212284,Balaclava Rd opp Bligh St,-33.784876,151.092067
+212285,Balaclava Rd at Bligh St,-33.785059,151.09199
+212286,Balaclava Rd at Corunna Rd,-33.784023,151.093932
+212287,Balaclava Rd at Hunts Ave,-33.784284,151.093674
+212288,May St before Blaxland Rd,-33.788547,151.085246
+212289,May St after Blaxland Rd,-33.788661,151.085313
+215043,Macarthur St after Thomas St,-33.810386,151.014239
+215044,Macarthur St before Thomas St,-33.810883,151.014271
+215067,Victoria Rd at Brabyn St,-33.808539,151.016056
+215068,Victoria Rd at Wandsworth St,-33.808703,151.016559
+215069,George St after Smith St,-33.814521,151.007809
+215070,George St before MacArthur St,-33.815401,151.010956
+215093,Pennant St opp Collett Park,-33.808057,151.019642
+215097,Pennant St opp Symonds Ave,-33.80686,151.021046
+215098,Pennant St after Symonds Ave,-33.806626,151.020983
+215099,Pennant St before Collett Pde,-33.805053,151.022345
+215133,"Redeemer Baptist School, Pennant Hills Rd",-33.79486,151.016037
+215134,"Burnside Public School, Pennant Hills Rd",-33.793291,151.018838
+215135,Pennant Hills Rd opp Vista St,-33.791196,151.020906
+2113187,"Macquarie Park Station, Waterloo Rd, Stand E",-33.785542,151.129156
+2113211,Waterloo Rd opp Khartoum Rd,-33.78063,151.122219
+2113213,"Macquarie University Station, Waterloo Rd, Stand C",-33.778479,151.119312
+2113219,Waterloo Rd after Coolinga St,-33.783528,151.126079
+2113221,Waterloo Rd at Byfield St,-33.779786,151.12107
+2113223,"Macquarie University Station, Waterloo Rd, Stand A",-33.778421,151.119594
+2113224,Waterloo Rd opp Byfield St,-33.779296,151.120841
+2113225,Waterloo Rd at Khartoum Rd,-33.781218,151.123397
+2113226,Waterloo Rd opp Coolinga St,-33.782878,151.125615
+2113232,"Macquarie Centre, Stand A",-33.776738,151.119112
+2113249,"Macquarie University Campus, University Ave, Stand B",-33.776915,151.113127
+2113310,"Macquarie Park Station, Waterloo Rd, Stand F",-33.784516,151.127841
+2113311,"Macquarie Park Station, Waterloo Rd, Stand C",-33.784521,151.127414
+2113319,"Macquarie University Station, Herring Rd, Stand D",-33.776863,151.118549
+2113324,"Macquarie Park Station, Waterloo Rd, Stand D",-33.785523,151.128845
+2115100,Stewart St before Marsden Rd,-33.796956,151.062604
+2115101,Stewart St after King St,-33.797358,151.060808
+2117111,Kissing Point Rd before Kirby St,-33.799166,151.045896
+2117114,Sturt St opp Sturt Park,-33.797028,151.045276
+2117115,"Sturt Park, Sturt St",-33.797146,151.045211
+2117117,"Dundas Branch Library, Sturt St",-33.796032,151.043101
+2117118,"Telopea Public School, Sturt St",-33.796195,151.043159
+2117119,Yates Ave after King St,-33.796784,151.059529
+2117120,Yates Ave opp Yates Avenue Public School,-33.795518,151.057381
+2117121,Terry Rd opp Darvall Rd,-33.789661,151.070193
+2117123,Kissing Point Rd opp Bells Rd,-33.804156,151.029724
+2117124,Kissing Point Rd at Bells Rd,-33.803768,151.03063
+2117134,Terry Rd opp Brush Farm Corrective Services Academy,-33.790588,151.066512
+2117135,Terry Rd at Milton Ave,-33.790257,151.067808
+2117174,"Dundas Public School, Kissing Point Rd",-33.803374,151.037318
+2117182,Evans Rd at Yates Ave,-33.791909,151.050598
+2122122,Hillview Rd opp Marist College,-33.78885,151.077522
+2122123,"Marist College, Hillview Rd",-33.788741,151.077207
+2122124,Terry Rd at Shaftsbury Rd,-33.788521,151.075836
+2122126,"Braemar Park, Terry Rd",-33.789187,151.072531
+2122127,Terry Rd opp Tarrants Ave,-33.788954,151.072867
+2122128,Terry Rd at Darvall Rd,-33.789787,151.07023
+2122129,"Brush Farm Corrective Services Academy, Terry Rd",-33.790803,151.066304
+2122130,Terry Rd opp Milton Ave,-33.79036,151.067985
+2122138,Balaclava Rd after Agincourt Rd,-33.779778,151.103399
+2122139,Balaclava Rd at Agincourt Rd,-33.779678,151.103968
+2122140,Balaclava Rd opp Daughters of Charity,-33.779088,151.105286
+2122142,Balaclava Rd before Epping Rd,-33.777926,151.107492
+2122143,"Daughters of Charity, Balaclava Rd",-33.778839,151.105497
+2122144,Balaclava Rd before Abuklea Rd,-33.781166,151.100658
+2122145,Balaclava Rd after Abuklea Rd,-33.781041,151.100606
+2122146,Balaclava Rd opp Lincoln St,-33.782215,151.098297
+2122147,Balaclava Rd at Raymond St,-33.781887,151.098644
+2122148,"Irene Park, Balaclava Rd",-33.783124,151.09629
+2122149,Balaclava Rd opp Irene Park,-33.783247,151.095664
+2122208,Balaclava Rd before Lincoln St,-33.782497,151.097259
+2122211,Terry Rd before Midson Rd,-33.788534,151.075006
+2150100,Pennant St at Isabella St,-33.804668,151.022772
+2150111,"Parramatta Station, Stand A2",-33.817394,151.004608
+2150116,"Macarthur Girls High School, Macarthur St",-33.812951,151.013518
+2150117,Macarthur St opp Macarthur Girls High School,-33.813309,151.013594
+2150119,"Parramatta Station, Stand B3",-33.817594,151.004573
+2150121,"Parramatta Station, Stand A3",-33.817676,151.005064
+2150139,"Collett Park, Pennant St",-33.808254,151.019482
+213425,"Burwood Station, Burwood Rd, Stand H",-33.876592,151.103935
+213433,"Westfield Burwood, Burwood Rd",-33.874872,151.104247
+213453,"Burwood Station, Burwood Rd, Stand G",-33.876261,151.10384
+215066,Smith St before Phillip St,-33.813569,151.006462
+219411,"Campsie Station, Beamish St, Stand B",-33.90978,151.103433
+219417,"Campsie Station, Beamish St, Stand C",-33.909855,151.103626
+2150296,Smith St after Phillip St,-33.813653,151.006626
+200031,"Wynyard Station, York St, Stand J",-33.866443,151.205835
+211322,Epping Rd at Rivett Rd,-33.797606,151.138719
+211323,Epping Rd before Pittwater Rd,-33.797538,151.137673
+211811,"Carlingford Light Rail, Lloyds Ave",-33.782746,151.046789
+211817,Carlingford Rd after Rembrandt St,-33.77707,151.054484
+211818,Carlingford Rd opp Hepburn Ave,-33.776411,151.057455
+211819,Carlingford Rd at Hepburn Ave,-33.776717,151.056753
+211820,Carlingford Rd opp Rembrandt St,-33.777252,151.054418
+211835,Pennant Hills Rd opp Sydney Bible Baptist College,-33.786786,151.030442
+211836,Pennant Hills Rd at Westminster Ave,-33.78575,151.03331
+211837,171 Pennant Hills Rd,-33.786044,151.035388
+211838,"Cumberland High School, Pennant Hills Rd",-33.785368,151.039998
+211839,Pennant Hills Rd opp Charles St,-33.78487,151.042639
+211840,Pennant Hills Rd at Lloyds Ave,-33.782947,151.047035
+211842,Pennant Hills Rd after Janell Cres,-33.781162,151.050855
+211843,Pennant Hills Rd before Evans Rd,-33.782007,151.050321
+211844,Pennant Hills Rd opp Lloyds Ave,-33.783153,151.046892
+211847,Pennant Hills Rd opp Cumberland High School,-33.785905,151.039017
+211848,Pennant Hills Rd after Tintern Ave,-33.786433,151.036434
+212111,"Epping Station, Beecroft Rd, Stand C",-33.773053,151.081967
+212190,Rawson St after Carlingford Rd,-33.772331,151.080726
+215129,"Belmore Park, Pennant Hills Rd",-33.801933,151.007031
+215130,Pennant Hills Rd at Bellevue St,-33.799583,151.009178
+215131,Pennant Hills Rd at Sutherland Rd,-33.798232,151.01043
+215132,Pennant Hills Rd before James Ruse Dr,-33.796242,151.012236
+215136,"The King's School, Pennant Hills Rd",-33.788319,151.026465
+215137,Pennant Hills Rd opp Redeemer Baptist School,-33.794326,151.017594
+215138,Pennant Hills Rd after James Ruse Dr,-33.796566,151.012207
+215139,Pennant Hills Rd opp Sutherland Rd,-33.797862,151.010967
+215140,Pennant Hills Rd before Bellevue St,-33.798946,151.009959
+215141,Pennant Hills Rd opp Belmore Park,-33.801292,151.007831
+215142,O'Connell St opp Harold St,-33.804087,151.002787
+2000142,"Wynyard Station, Clarence St, Stand R",-33.865478,151.204827
+2066228,"Lane Cove Interchange, Longueville Rd, Stand C",-33.812497,151.171744
+2113202,"Macquarie Park Station, Lane Cove Rd, Stand A",-33.785743,151.128095
+2113206,"Macquarie Park Station, Lane Cove Rd, Stand B",-33.785625,151.127717
+2113318,"Macquarie University Station, Waterloo Rd, Stand B",-33.777762,151.118728
+2117142,"Sydney Bible Baptist College, Pennant Hills Rd",-33.786737,151.030804
+2117143,Pennant Hills Rd opp The King's School,-33.788837,151.025632
+2117144,Pennant Hills Rd at Vista St,-33.791589,151.020908
+2117202,"Meadowbank Education Trust School, Pennant Hills Rd",-33.785992,151.032817
+2118103,Pennant Hills Rd at Charles St,-33.785051,151.042541
+2118252,"Cumberland High School, Dunmore Ave",-33.78547,151.0382
+2121213,Carlingford Rd at Kent St,-33.772089,151.075547
+2150108,Victoria Rd opp Prince Alfred Square,-33.80849,151.0044
+2150110,"Prince Alfred Square, Victoria Rd",-33.808602,151.004335
+2150150,"Parramatta Leagues Club, O'Connell St",-33.806932,151.001932
+2150151,O'Connell St at Fennell St,-33.804893,151.002781
+2150152,"Our Lady of Mercy College, O'Connell St",-33.807913,151.001861
+2151162,Albert St opp Parramatta North Public School,-33.803425,151.00519
+2151210,"Parramatta North Public School, Albert St",-33.803506,151.004808
+200013,Sussex St at Erskine St,-33.866523,151.203516
+200018,Sussex St before Erskine St,-33.866123,151.203453
+200048,"Wynyard Station, York St, Stand P",-33.864755,151.205681
+211253,Lane Cove Rd at Price St,-33.808738,151.107541
+211254,Lane Cove Rd at Wolger Rd,-33.807202,151.109316
+211255,Lane Cove Rd opp Seventh Day Adventist Church,-33.805254,151.111597
+211263,Lane Cove Rd after Quarry Rd,-33.804706,151.112641
+211264,"Seventh Day Adventist Church, Lane Cove Rd",-33.805545,151.111644
+211265,Lane Cove Rd at Myra Ave,-33.807103,151.10985
+211267,Church St opp Junction St,-33.819273,151.100099
+211268,Church St at Riverside Ave,-33.821199,151.09817
+211269,Church St after Well St,-33.821448,151.097508
+211271,Church St at Morrison Rd,-33.818099,151.101069
+211272,"Top Ryde Shops, Church St",-33.814003,151.105369
+211321,Epping Rd after Delhi Rd,-33.795417,151.136117
+211325,Epping Rd opp Delhi Rd,-33.794636,151.134544
+211326,Epping Rd at Ryrie St,-33.792513,151.131818
+211328,Epping Rd before Lane Cove Rd,-33.788655,151.126764
+211329,Epping Rd after Lane Cove Rd,-33.787208,151.124845
+211330,Epping Rd at Hawkes Pathway,-33.785915,151.120158
+211331,Culloden Rd after Talavera Rd,-33.767679,151.11252
+211333,"Waterloo Park, Waterloo Rd, Stand C",-33.769601,151.107197
+211334,Waterloo Rd before Vimiera Rd,-33.768422,151.10555
+211335,"Marsfield Park, Vimiera Rd",-33.769224,151.103772
+211375,Khartoum Rd after Talavera Rd,-33.779366,151.124828
+211378,Khartoum Rd before Talavera Rd,-33.779549,151.12439
+211395,Lane Cove Rd after Bridge Rd,-33.797335,151.115127
+211396,Lane Cove Rd before Ford St,-33.795123,151.117466
+211398,Lane Cove Rd opp Ford St,-33.795253,151.117733
+211845,Pennant Pde at Mars St,-33.776753,151.060401
+211894,Willoughby St after Pennant Pde,-33.777848,151.061069
+212124,49 Epping Rd,-33.770666,151.09067
+212126,Epping Rd opp Smith St,-33.773964,151.084858
+212137,Epping Rd before Pembroke St,-33.770905,151.091113
+212138,Epping Rd at Crandon Rd,-33.772385,151.088075
+212154,"Epping Station, Beecroft Rd, Stand D",-33.772059,151.081293
+212216,Epping Rd after Culloden Rd,-33.773907,151.102632
+212217,Epping Rd after Balaclava Rd,-33.777277,151.107277
+212218,Epping Rd at Culloden Rd,-33.775096,151.104283
+212220,Epping Rd at Vimiera Rd,-33.77236,151.100488
+212221,Epping Rd at Crimea Rd,-33.770962,151.097053
+212222,"Epping Boys High School, Vimiera Rd",-33.771908,151.101269
+212223,Vimiera Rd opp Marsfield Park,-33.769328,151.1035
+212224,Waterloo Rd after Vimiera Rd,-33.76827,151.10565
+212225,"Waterloo Park, Waterloo Rd, Stand B",-33.769638,151.107512
+212226,Culloden Rd after Waterloo Rd,-33.769959,151.109921
+212228,Culloden Rd at Talavera Rd,-33.767554,151.112436
+212229,Talavera Rd at Busaco Rd,-33.765801,151.110706
+212230,14 Busaco Rd,-33.764081,151.112372
+212231,15 Busaco Rd,-33.762511,151.11425
+212232,7 Busaco Rd,-33.764093,151.112587
+212233,Busaco Rd before Talavera Rd,-33.765212,151.111451
+212234,Vimiera Rd opp Epping Boys High School,-33.771209,151.102098
+212290,Epping Rd before Culloden Rd,-33.774586,151.104077
+212291,Epping Rd at Vimiera Rd,-33.772568,151.101318
+212292,Epping Rd opp Crimea Rd,-33.770717,151.096985
+213780,Majors Bay Rd at Gallipoli St,-33.857955,151.10363
+213781,"Rothwell Park, Majors Bay Rd",-33.860112,151.103948
+213782,Crane St at Broughton St,-33.861417,151.105726
+213812,Concord Rd at Cropley St,-33.826564,151.091456
+213813,Concord Rd after Llewellyn St,-33.829061,151.089032
+213815,Concord Rd at Phoenix Ave,-33.836196,151.0881
+213816,Concord Rd at Merville St,-33.838064,151.087828
+213825,Concord Rd at Currawang St,-33.840618,151.088516
+213826,Concord Rd at Colane St,-33.843616,151.08934
+213828,Concord Rd at Nirranda St,-33.848793,151.089798
+213830,Concord Rd after Yaralla St,-33.852144,151.090593
+213831,"Strathfield North Public School, Concord Rd",-33.855243,151.091362
+213835,Concord Rd before Victoria Ave,-33.848068,151.089488
+213845,Concord Rd at Cavell Ave,-33.827698,151.089516
+213846,"Ryde Bridge, Concord Rd",-33.824861,151.092659
+213854,"Rhodes Station, Concord Rd, Stand A",-33.831035,151.087933
+213855,"Rhodes Station, Concord Rd, Stand B",-33.831226,151.08829
+2000133,"Lang Park, York St",-33.864031,151.20559
+2000189,Clarence St opp Barrack St,-33.867934,151.205109
+2066153,Centennial Ave at Elizabeth Pde,-33.808372,151.165411
+2066154,Centennial Ave opp Elizabeth Pde,-33.808483,151.165564
+2066179,Mowbray Rd at Hatfield St,-33.804919,151.157602
+2066180,Mowbray Rd before Hatfield St,-33.804704,151.157085
+2066181,Mowbray Rd opp Mowbray Public School,-33.804379,151.153998
+2066182,"Mowbray Public School, Mowbray Rd",-33.804389,151.154979
+2066183,Mowbray Rd at Hinkler Cres,-33.80394,151.151836
+2066184,Mowbray Rd opp Fitzsimmons Ave,-33.803783,151.149791
+2066185,Mowbray Rd at Fitzsimmons Ave,-33.803589,151.149335
+2066186,Mowbray Rd at Girraween Ave,-33.805466,151.161142
+2066187,Mowbray Rd opp Girraween Ave,-33.8053,151.160824
+2066188,Mowbray Rd opp West Chatswood Library,-33.805803,151.16326
+2066189,"West Chatswood Library, Mowbray Rd",-33.805721,151.163563
+2066190,Mowbray Rd before Centennial Ave,-33.806071,151.165837
+2066191,Mowbray Rd after Centennial Ave,-33.806216,151.165945
+2066229,Epping Rd at Coxs Lane,-33.811726,151.168045
+2066233,Mowbray Rd opp Hinkler Cres,-33.804034,151.151618
+2066249,Epping Rd after Centennial Ave,-33.810986,151.165392
+2066250,Epping Rd opp Coxs Lane,-33.81164,151.168372
+2066260,Mowbray Rd at Mindarie St,-33.805224,151.159587
+2066267,"Lane Cove Interchange, Longueville Rd, Stand A",-33.812263,151.171658
+2112190,"Ryde Wesley Uniting Church, Church St",-33.815162,151.104234
+2112204,Lane Cove Rd opp Byron Park,-33.800231,151.114197
+2112205,"Byron Park, Lane Cove Rd",-33.800323,151.114482
+2112208,"Top Ryde City Shopping Centre, Devlin St",-33.812124,151.10549
+2112234,Lane Cove Rd before Quarry Rd,-33.804209,151.112814
+2112242,Lane Cove Rd after Buffalo Rd,-33.808476,151.108228
+2113109,Lane Cove Rd at Coxs Rd,-33.793091,151.120116
+2113170,Lane Cove Rd after Allengrove Cres,-33.789352,151.124151
+2113171,Lane Cove Rd opp Allengrove Cres,-33.788844,151.124284
+2113180,Culloden Rd before Gymnasium Rd,-33.769976,151.110144
+2113189,Fontenoy Rd after Lane Cove Rd,-33.779487,151.133372
+2113190,Fontenoy Rd before Lane Cove Rd,-33.779185,151.133211
+2113191,Fontenoy Rd opp Tuckwell Pl,-33.778151,151.131532
+2113192,Fontenoy Rd before Tuckwell Pl,-33.777702,151.131277
+2113193,Fontenoy Rd opp Fontenoy Park,-33.777081,151.130103
+2113194,"Fontenoy Park, Fontenoy Rd",-33.776673,151.129801
+2113195,Fontenoy Rd at Khartoum Rd,-33.775992,151.128645
+2113196,Fontenoy Rd at Khartoum Rd,-33.775913,151.128777
+2113197,Khartoum Rd before Talavera Rd,-33.778186,151.126046
+2113198,Khartoum Rd after Talavera Rd,-33.778019,151.125973
+2113201,Lane Cove Rd after Talavera Rd,-33.78357,151.130281
+2113203,Epping Rd before Wicks Rd,-33.7909,151.130272
+2113205,Epping Rd after Wicks Rd,-33.79092,151.129751
+2113207,Lane Cove Rd before Talavera Rd,-33.78287,151.130592
+2113214,Khartoum Rd after Waterloo Rd,-33.780338,151.123563
+2113215,Khartoum Rd before Waterloo Rd,-33.780547,151.123593
+2113218,Lane Cove Rd after Twin Rd,-33.798339,151.114923
+2113227,"Macquarie Centre, Stand C",-33.7763,151.119645
+2113228,"Macquarie Centre, Stand D",-33.776181,151.119789
+2113233,Lane Cove Rd opp Coxs Rd,-33.7928,151.119982
+2113234,Epping Rd opp Sabraon Rd,-33.779332,151.110637
+2113238,Epping Rd after Balaclava Rd,-33.778199,151.109142
+2113239,Epping Rd before Herring Rd,-33.780743,151.112636
+2113240,Epping Rd opp Booth Reserve,-33.783501,151.116232
+2113241,Epping Rd opp Paul St,-33.785822,151.121715
+2113242,Epping Rd before Lane Cove Rd,-33.786887,151.125175
+2113243,Epping Rd after Lane Cove Rd,-33.788607,151.12738
+2113250,"Macquarie University Campus, University Ave, Stand A",-33.776964,151.113989
+2113302,Epping Rd before Delhi Rd,-33.793517,151.133678
+2118156,Pennant Pde before Keeler St,-33.777531,151.060407
+2121119,Willoughby St after Orchard St,-33.777409,151.062958
+2121120,"Loftus Square Park, Willoughby St",-33.777045,151.064478
+2121122,Willoughby St at Ryde St,-33.776192,151.068115
+2121123,Boronia Ave at Midson Rd,-33.775982,151.071467
+2121143,Bridge St at Kent St,-33.775217,151.077001
+2121144,Boronia Ave at Midson Rd,-33.775807,151.072334
+2121145,Willoughby St after Ryde St,-33.776379,151.067992
+2121150,"Loftus Square Park, Willoughby St",-33.777199,151.064529
+2121151,Willoughby St at Orchard St,-33.77764,151.062748
+2121214,Epping Rd before Smith St,-33.7738,151.084858
+2122117,"Booth Reserve, Epping Rd",-33.783668,151.115928
+2122118,Epping Rd after Herring Rd,-33.781262,151.112799
+2122221,Epping Rd at Sobraon Rd,-33.779442,151.110269
+2137115,Wellbank St opp Concord Fire Station,-33.858206,151.092631
+2137116,"Central Park, Wellbank St",-33.857546,151.095764
+2137117,"Concord Library, Wellbank St",-33.857019,151.098231
+2137130,"Concord Shops, Wellbank St",-33.85612,151.1024
+206789,Anderson St opp Tulip St,-33.792772,151.181505
+206790,Ashley St before Archer St,-33.790297,151.182468
+206930,Boundary St at Spearman St,-33.786095,151.183374
+206931,Boundary St at Archbold Rd,-33.784262,151.189089
+206932,Boundary St opp Penshurst St,-33.783366,151.191965
+206966,Babbage Rd at Park Ave,-33.778626,151.194931
+206967,"Roseville Scout Group, Warringah Rd",-33.775005,151.198089
+206980,Archer St at William St,-33.78866,151.182136
+208669,Warringah Rd opp Maxwell Pde,-33.754412,151.222741
+208670,Warringah Rd before Fitzpatrick Ave,-33.753414,151.224219
+208671,"Forestway Shopping Centre, Forest Way",-33.749941,151.225058
+208733,Warringah Rd at Valley Rd,-33.763797,151.205758
+208734,Warringah Rd at Ryrie Ave,-33.762352,151.206836
+208735,Warringah Rd after Woodlands Rd,-33.759921,151.209607
+208736,Warringah Rd opp Melwood Ave,-33.75984,151.21231
+208737,Warringah Rd opp Darley St,-33.760016,151.213664
+208738,Warringah Rd after Ferguson St,-33.76063,151.21722
+208739,Warringah Rd after Brown St,-33.758501,151.219299
+208740,Warringah Rd before Altona Ave,-33.756417,151.220454
+210143,"Warriewood B-Line, Pittwater Rd",-33.696788,151.301419
+210145,Pittwater Rd opp Namona St,-33.700905,151.299493
+210146,"Lakeside Park, Pittwater Rd",-33.702579,151.2982
+210147,Pittwater Rd opp Garden St,-33.705659,151.297407
+210188,Rickard Rd opp Venetian Rd,-33.708401,151.292476
+210189,Anana Rd after Rickard Rd,-33.704729,151.286819
+210190,Anana Rd after Elanora Rd,-33.70194,151.282075
+210191,Elanora Rd before Coolangatta Ave,-33.701606,151.280774
+210192,Kalang Rd after Elanora Rd,-33.700371,151.279518
+210193,Kalang Rd opp Allington Cres,-33.699276,151.280316
+210194,Kalang Rd opp Elanora Heights Community Centre,-33.697396,151.280243
+210195,Kalang Rd at St Andrews Gate,-33.696231,151.279788
+210256,Pittwater Rd at Arnott Cres,-33.693847,151.303676
+210366,"Pittwater High School, Mona St, Stand C",-33.669961,151.302867
+210378,Pittwater Rd opp Turimetta St,-33.682245,151.30335
+210379,Pittwater Rd opp Jenkins St,-33.684703,151.304023
+210380,Pittwater Rd at Coronation St,-33.687366,151.304712
+210389,Pittwater Rd at Cook Tce,-33.688791,151.30496
+2067133,Anderson St opp Chatswood Presbyterian Church,-33.794383,151.18224
+2101116,95 Rickard Rd,-33.707335,151.289476
+220614,"Clemton Park Shops, Bexley Rd",-33.927966,151.109061
+2207121,"Bexley North Station, Bexley Rd",-33.938739,151.114334
+2207184,"Bexley North Station, Bexley Rd",-33.938691,151.114135
+2208125,"Clemton Park Shops, Bexley Rd",-33.928043,151.108878
+219479,Seventh Ave at Beamish St,-33.903976,151.10294
+219484,Seventh Ave after Beamish St,-33.904198,151.102585
+222023,"Westfield Hurstville, Forest Rd",-33.96736,151.103809
+206771,Anderson St opp St Pius X College,-33.79517,151.1826
+208451,Booralie Rd opp Booralie Rd Shops,-33.683498,151.228213
+208452,Myoora Rd at Booralie Rd,-33.682125,151.226133
+208515,Sir Thomas Mitchell Dr after Mathews St,-33.736666,151.189376
+208516,Sir Thomas Mitchell Dr opp Grimes Pl,-33.736996,151.192242
+208517,Kambora Ave opp Kambora Public School,-33.738709,151.194254
+208518,Kambora Ave opp Woolrych Cres,-33.740038,151.197553
+208519,"Frenchs Forest Bushland Cemetery, Kambora Ave",-33.74195,151.200029
+208558,"Glenrose Village Shopping Centre, Glen St",-33.739734,151.210319
+208563,Prahran Ave opp Mimosa St,-33.746969,151.202601
+208564,"Maitland Reserve, Prahran Ave",-33.746323,151.199639
+208565,Prahran Ave opp Hoddle Cres,-33.744444,151.198721
+208566,Sir Thomas Mitchell Dr before Allworth Dr,-33.742483,151.196831
+208567,Sir Thomas Mitchell Dr after Twynam Rd,-33.741581,151.194323
+208568,Sir Thomas Mitchell Dr before Chesterman Cres,-33.740458,151.191704
+208569,"Macfarlane Reserve, Sir Thomas Mitchell Dr",-33.738433,151.190565
+208657,"Frenchs Forest Bushland Cemetery, Hakea Ave",-33.742385,151.20185
+208658,20 Hakea Ave,-33.740297,151.203175
+208659,Hakea Ave opp Lockwood Ave,-33.738974,151.205195
+208667,Lockwood Ave opp Peacock Pde,-33.739165,151.206067
+208668,"Belrose Library, Lockwood Ave",-33.740164,151.208104
+208675,Adams St after Forest Way,-33.745696,151.221867
+208676,Blackbutts Rd opp Prince Charles Rd,-33.744128,151.219369
+208677,Blackbutts Rd at Dakara Dr,-33.742408,151.217721
+208678,Blackbutts Rd opp Frenchs Forest Showground,-33.741948,151.21476
+208679,Blackbutts Rd opp Lionel Watts Sports & Community Centre,-33.741883,151.212808
+208680,Blackbutts Rd at Athol St,-33.741131,151.210168
+208681,Pound Ave after Blackbutts Rd,-33.742177,151.208416
+208682,Pound Ave at Mulawa Pl,-33.744027,151.207945
+208683,Pound Ave at Kawana St,-33.745433,151.206394
+208684,Kawana St at Prahran Ave,-33.746952,151.206268
+210144,Pittwater Rd at Walsh St,-33.69846,151.300622
+210163,Mona Vale Rd before Chiltern Rd,-33.679414,151.264143
+210196,Powderworks Rd at Elanora Rd,-33.694494,151.277753
+210197,Powderworks Rd at Wilga St,-33.692786,151.275266
+210198,Powderworks Rd at Wilson Ave,-33.690216,151.272166
+210260,"Pittwater Golf Centre, Pittwater Rd",-33.695321,151.302557
+210433,Narla Rd opp Minkara Reserve,-33.658453,151.283906
+2086101,Forest Way before Adams St,-33.747124,151.223124
+2101101,Mona Vale Rd opp Bahai Temple,-33.683655,151.261295
+2101102,Mona Vale Rd opp Tumburra St,-33.685719,151.252457
+2101103,Mona Vale Rd at Kimbriki Rd,-33.68795,151.239033
+2101125,Powderworks Rd opp Wattle Rd,-33.686495,151.268098
+213319,Burwood Rd opp Mitchell St,-33.893918,151.100405
+213320,Burwood Rd opp Launcelot Ave,-33.896742,151.099831
+213321,Burwood Rd after Launcelot Ave,-33.896593,151.099681
+213359,Burwood Rd at Lyminge Rd,-33.900309,151.099112
+213360,Burwood Rd at Yandarlo St,-33.899875,151.099046
+213431,Burwood Rd at Parramatta Rd,-33.869516,151.105334
+213432,Burwood Rd opp Burwood Park,-33.87255,151.10473
+213434,"Burwood Station, Burwood Rd, Stand F",-33.87788,151.103666
+213447,Burwood Rd after Liverpool Rd,-33.887173,151.101652
+213451,"Burwood Station, Burwood Rd, Stand E",-33.877722,151.103542
+213454,Burwood Rd opp Westfield Burwood,-33.874588,151.104136
+213461,"Burwood Park, Burwood Rd",-33.872384,151.104593
+213462,Burwood Rd before Parramatta Rd,-33.869997,151.105049
+213628,Burwood Rd at Mitchell St,-33.894175,151.100178
+213631,Burwood Rd after Liverpool Rd,-33.888168,151.10161
+213724,Burwood Rd after Burton St,-33.867223,151.10561
+213725,Burwood Rd at Gipps St,-33.865434,151.106112
+213726,Burwood Rd at Stanley St,-33.864156,151.106962
+213727,Burwood Rd at Crane St,-33.86302,151.107732
+213735,Crane St at Broughton St,-33.861872,151.10636
+213736,Majors Bay Rd opp Rothwell Park,-33.860055,151.10372
+213738,"Concord Shops, Majors Bay Rd",-33.857167,151.1033
+213790,Burwood Rd at Crane St,-33.862921,151.107972
+213794,Burwood Rd at Stanley St,-33.864346,151.107013
+213795,"Concord Private Hospital, Burwood Rd",-33.865244,151.106419
+213817,Hospital Rd opp Nullawarra Ave,-33.839042,151.089024
+213818,"NSW Institute of Sports Medicine, Hospital Rd",-33.836705,151.092162
+213819,Hospital Rd opp Concord Hospital Gate 3,-33.835332,151.094401
+213822,"Concord Hospital Gate 1, Hospital Rd, Stand B",-33.837333,151.091539
+213823,"Concord Hospital Gate 1, Hospital Rd, Stand A",-33.837519,151.091329
+213824,Hospital Rd at Nullawarra Ave,-33.838395,151.090167
+213832,Concord Rd opp Strathfield North Public School,-33.855316,151.091223
+213833,Concord Rd after Hillier St,-33.852079,151.090405
+213837,Concord Rd at Coonong Rd,-33.843202,151.089071
+213838,Concord Rd at Wallaroy St,-33.841142,151.088505
+213839,Concord Rd opp Merville St,-33.838285,151.087726
+213840,Concord Rd at Phoenix Ave,-33.836362,151.08779
+213841,"Rhodes Corporate Park, Concord Rd",-33.834492,151.08867
+213843,"Concord Hospital Gate 3, Hospital Rd",-33.835541,151.094369
+219422,Beamish St opp Dan's Corner,-33.917255,151.104161
+219459,"Dan's Corner, Beamish St",-33.917274,151.104345
+219469,Bexley Rd at Vicliffe Ave,-33.922714,151.107147
+220666,Bexley Rd opp Vicliffe Ave,-33.92259,151.107257
+220742,Croydon Rd at Unwin St,-33.954439,151.106195
+220851,"Kingsgrove Public School, Stoney Creek Rd",-33.949104,151.105294
+220867,Stoney Creek Rd opp Kingsgrove Public School,-33.949246,151.105243
+222034,Park Rd at Cross St,-33.965276,151.104607
+222035,"Hurstville Presbyterian Church, Park Rd",-33.964146,151.103618
+222036,Queens Rd opp Patrick St,-33.963997,151.102269
+222091,Queens Rd at Wright St,-33.961698,151.105653
+222094,Queens Rd before Romani Ave,-33.959629,151.109426
+222096,Queens Rd at Wright St,-33.961902,151.105588
+2113325,"Macquarie University Hospital, Talavera Rd",-33.772837,151.117984
+2113326,Talavera Rd opp Macquarie University Hospital,-33.772666,151.118094
+2122206,"Waterloo Park, Waterloo Rd, Stand A",-33.769684,151.107577
+2137106,"Concord Shops, Wellbank St",-33.856186,151.102753
+2137108,Wellbank St opp Concord Library,-33.857148,151.098264
+2137109,Wellbank St opp Central Park,-33.857697,151.095745
+2137110,"Concord Fire Station, Wellbank St",-33.858378,151.092649
+2137133,Burwood Rd before Burton St,-33.867389,151.105741
+2207105,Stoney Creek Rd before Preddys Rd,-33.949121,151.1139
+2207114,Preddys Rd opp Bexley Aquatic Centre,-33.947449,151.113197
+2207115,"Bexley Aquatic Centre, Preddys Rd",-33.947427,151.113396
+2207123,New Illawarra Rd opp MacDonald Cres,-33.942462,151.114804
+2207158,New Illawarra Rd at Edward St,-33.941853,151.114557
+2207165,Stoney Creek Rd at Mimosa St,-33.949208,151.113
+2207179,Barnsbury Gr opp Whitbread Park,-33.94115,151.115709
+2207180,New Illawarra Rd opp Tomkins St,-33.943546,151.114855
+2207181,New Illawarra Rd at Tomkins St,-33.943604,151.114595
+2207195,Stoney Creek Rd at St Georges Rd,-33.949086,151.111066
+2207237,Stoney Creek Rd at Laycock St,-33.948857,151.110227
+2207245,New Illawarra Rd at Heath St,-33.944958,151.113526
+2207246,New Illawarra Rd opp Heath St,-33.944783,151.113898
+2207248,Croydon Rd opp Louis Tce,-33.952164,151.104202
+2207249,Croydon Rd at Leslie Rd,-33.956724,151.10817
+2220104,Croydon Rd at Beronga Ave,-33.954528,151.106073
+2220300,Queens Rd after Romani Ave,-33.959633,151.109108
+2220312,Croydon Rd at Bristol Rd,-33.957371,151.108578
+2220313,Croydon Rd at Barnards Ave,-33.950927,151.102953
+2220328,"Hurstville Station, Stand A",-33.966366,151.102222
+2220332,"Hurstville Station, Barratt St, Stand F",-33.965675,151.102128
