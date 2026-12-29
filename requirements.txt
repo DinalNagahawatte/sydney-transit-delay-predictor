@@ -1,0 +1,8 @@
+requests
+gtfs-realtime-bindings
+pandas
+pyarrow
+scikit-learn
+joblib
+streamlit
+python-dotenv
