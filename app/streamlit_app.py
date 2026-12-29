@@ -249,3 +249,8 @@ with tab2:
         .rename("Mean Delay (s)")
     )
     st.bar_chart(by_route, width="stretch")
+
+    st.markdown("---")
+st.caption(
+    "© 2026 Dinal Nagahawatte · Transit data sourced from Transport for NSW Open Data."
+)
