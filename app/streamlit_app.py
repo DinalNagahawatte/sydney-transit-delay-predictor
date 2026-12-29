@@ -1,8 +1,8 @@
+from pathlib import Path
 import joblib
 import numpy as np
 import pandas as pd
 import streamlit as st
-from pathlib import Path
 
 # ---------------------------------------------------------------------------
 # 1. Page Config & Custom UI/UX Styling
@@ -66,15 +66,15 @@ st.markdown(
 # ---------------------------------------------------------------------------
 BASE_DIR = Path(__file__).resolve().parent.parent
 FEATURES_PATH = BASE_DIR / "data" / "processed" / "delay_features.parquet"
-REG_MODEL_PATH = BASE_DIR / "models" / "artifacts" / "delay_regressor.joblib"     # CHECK filename
-CLF_MODEL_PATH = BASE_DIR / "models" / "artifacts" / "delay_classifier.joblib"    # CHECK filename
+REG_MODEL_PATH = BASE_DIR / "models" / "artifacts" / "delay_regressor.joblib"
+CLF_MODEL_PATH = BASE_DIR / "models" / "artifacts" / "delay_classifier.joblib"
 
 # Column names — CHECK these match your delay_features.parquet schema
-ROUTE_COL = "route_short_name"   # CHECK
-STOP_COL = "stop_name"           # CHECK
-DELAY_COL = "arrival_delay"      # CHECK (in seconds)
-HOUR_COL = "hour"                # CHECK
-DOW_COL = "day_of_week"          # CHECK (0 = Monday ... 6 = Sunday)
+ROUTE_COL = "route_short_name"
+STOP_COL = "stop_name"
+DELAY_COL = "arrival_delay"
+HOUR_COL = "hour"
+DOW_COL = "day_of_week"
 
 
 @st.cache_data
@@ -216,7 +216,7 @@ with tab1:
             .rename(columns={HOUR_COL: "Hour", DELAY_COL: "Mean Delay (s)"})
             .set_index("Hour")
         )
-        st.bar_chart(hourly, use_container_width=True)
+        st.bar_chart(hourly, width="stretch")
     else:
         st.info("No hourly data available for this route.")
 
@@ -238,7 +238,7 @@ with tab2:
         .head(10)
     )
     bottlenecks["Mean Delay (s)"] = bottlenecks["Mean Delay (s)"].round(1)
-    st.dataframe(bottlenecks, use_container_width=True, hide_index=True)
+    st.dataframe(bottlenecks, width="stretch", hide_index=True)
 
     st.markdown("---")
     st.subheader("Average Delay by Route (seconds)")
@@ -248,4 +248,4 @@ with tab2:
         .sort_values(ascending=False)
         .rename("Mean Delay (s)")
     )
-    st.bar_chart(by_route, use_container_width=True)
+    st.bar_chart(by_route, width="stretch")
